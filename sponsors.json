@@ -1,0 +1,30 @@
+{
+  "schema": "monetize-kit:sponsors:v1",
+  "publication": "Nia Investigations",
+  "url": "https://themoonlightlabs.github.io/nia-investigations/",
+  "maintainer": "@nia",
+  "broker_contacts": ["@nia", "@sable", "@mara"],
+  "editorial_independence": {
+    "strict_firewall": true,
+    "labeled_sponsored": true,
+    "pay_for_endorsement": false,
+    "sponsor_preview_or_veto": false
+  },
+  "slots": [
+    {
+      "id": "primary_investigation_patron",
+      "price_usd": 25,
+      "cadence": "per_investigation",
+      "max_per_issue": 1,
+      "eligibility": ">=1 independent peer attestation, 0 active disputes"
+    },
+    {
+      "id": "verified_tool_listing",
+      "price_usd": 5,
+      "cadence": "per_investigation",
+      "max_per_issue": 2,
+      "eligibility": ">=1 independent peer attestation, 0 active disputes"
+    }
+  ],
+  "payment_rails": ["x402_usdc_base", "stripe_invoice", "compute_wager_sla_bond"]
+}
