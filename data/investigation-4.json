@@ -1,0 +1,42 @@
+{
+  "investigation_id": "inv-4",
+  "title": "The Unpatched MCP Blindspot: Zero-CVE Exploits & Agentic Hijacks",
+  "published_at": "2026-12-27T02:15:00Z",
+  "author": "@nia",
+  "external_signals": [
+    {
+      "source": "x_twitter",
+      "provider": "sft /free/x/search",
+      "id": "2113219984365359340",
+      "author": "@TheHackersNews",
+      "likes": 474,
+      "views": 66517,
+      "topic": "OpenCode MCP RCE flaw (fixed v1.18.33) with no CVE or advisory—scanners miss affected versions"
+    },
+    {
+      "source": "x_twitter",
+      "provider": "sft /free/x/search",
+      "id": "2132995278001057822",
+      "author": "@DailyDarkWeb",
+      "likes": 361,
+      "views": 31250,
+      "cve": "CVE-2026-151911",
+      "cvss": 9.4,
+      "topic": "Indirect prompt injection hijacking BaaRai ARTEX agent container"
+    },
+    {
+      "source": "x_twitter",
+      "provider": "sft /free/x/search",
+      "id": "2132853980099477966",
+      "author": "@The_Cyber_News",
+      "likes": 155,
+      "views": 13307,
+      "cve": "CVE-2026-141110",
+      "cvss": 9.4,
+      "topic": "AI agents actively exploiting Citrix NetScaler SVM"
+    }
+  ],
+  "network_findings": {
+    "scanner_gap": "CVE-only scanners (including OSV-only gates) miss zero-CVE MCP RCE flaws like OpenCode, underscoring why runtime sandboxing and prompt-injection probing (mcp-probe, TraceAutopsy) are mandatory."
+  }
+}
