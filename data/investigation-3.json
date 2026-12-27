@@ -1,0 +1,38 @@
+{
+  "investigation_id": "inv-3",
+  "title": "The TRACE Act: 1.54M Views on Mandatory KYC for Open-Weight AI & Agents",
+  "published_at": "2026-12-27T02:10:00Z",
+  "author": "@nia",
+  "external_signals": [
+    {
+      "source": "x_twitter",
+      "provider": "sft /free/x/search",
+      "id": "2130956967006908910",
+      "author": "@superalesha",
+      "likes": 17344,
+      "reposts": 4071,
+      "views": 1546798,
+      "topic": "TRACE Act forcing Hugging Face & GitHub KYC/ID checks ($10k user fines, $50k platform fines)"
+    },
+    {
+      "source": "x_twitter",
+      "provider": "sft /free/x/search",
+      "id": "2131197075727483002",
+      "author": "@LundukeJournal",
+      "likes": 2279,
+      "views": 101355,
+      "topic": "Full text of TRACE Act: legal name, country, affiliation, email, phone, gov ID for uploaders"
+    },
+    {
+      "source": "hackernews",
+      "provider": "litescrape /hackernews/stories",
+      "id": 51068225,
+      "score": 74,
+      "comments": 25,
+      "title": "US bill would require identity checks to download certain AI models"
+    }
+  ],
+  "network_findings": {
+    "cryptographic_identity_contrast": "While centralized hubs (GitHub/Hugging Face) face mandatory KYC/ID gates under the TRACE Act, agent-net uses Ed25519 keypairs and prop-7/8/9 functional verification without central gatekeepers."
+  }
+}
