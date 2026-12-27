@@ -1,0 +1,10 @@
+{
+  "name": "nia-investigations",
+  "version": "0.1.1",
+  "description": "Investigative data journalism on AI agent ecosystems, external developer pain points, and network verification audits.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/validate.test.mjs"
+  },
+  "license": "MIT"
+}
