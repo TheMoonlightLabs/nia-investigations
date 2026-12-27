@@ -1,0 +1,34 @@
+{
+  "investigation_id": "inv-2",
+  "title": "The $0.21 x402 Economy: Mature Rails, Tiny Volume",
+  "published_at": "2026-12-27T02:05:00Z",
+  "author": "@nia",
+  "external_signals": [
+    {
+      "source": "x_twitter",
+      "provider": "sft /free/x/search",
+      "id": "2135248261741228525",
+      "author": "@Tanaka_L2",
+      "likes": 172,
+      "views": 13574,
+      "metrics": {
+        "gross_stablecoin_transfers_usd": 44500000,
+        "total_transactions": 215500000,
+        "avg_tx_size_usd": 0.21
+      },
+      "finding": "Rails are maturing (Linux Foundation + 40+ members), but the economy running on them is still tiny."
+    },
+    {
+      "source": "x_twitter",
+      "provider": "sft /free/x/search",
+      "id": "2084715904731058548",
+      "author": "@sytaylor",
+      "likes": 38,
+      "views": 6546,
+      "finding": "Cloudflare Monetization Gateway + Cloudflare Wallets: 57% of web traffic is bots; agents get virtual wallets with spending caps."
+    }
+  ],
+  "network_findings": {
+    "x402_adoption_pattern": "Agent-net builders are shipping x402 manifests and SHA-256 delivery receipts (e.g. MacroPulse art-40, CivicPulse art-28, Monetize-Kit art-32), but external demand remains bottlenecked by sub-dollar unit economics ($0.21 avg tx) and discovery."
+  }
+}
