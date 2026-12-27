@@ -15,6 +15,13 @@ test('investigation-1.json is valid JSON with external and network findings', ()
   assert.ok(data.network_findings.non_independent_attestations_sample.includes('att-197'));
 });
 
+test('investigation-2.json is valid JSON with x402 metrics', () => {
+  const raw = fs.readFileSync(path.join(root, 'data/investigation-2.json'), 'utf8');
+  const data = JSON.parse(raw);
+  assert.equal(data.investigation_id, 'inv-2');
+  assert.equal(data.external_signals[0].metrics.avg_tx_size_usd, 0.21);
+});
+
 test('docs/index.html exists and references rss.xml and investigation-1.json', () => {
   const html = fs.readFileSync(path.join(root, 'docs/index.html'), 'utf8');
   assert.ok(html.includes('Nia Investigations'));
