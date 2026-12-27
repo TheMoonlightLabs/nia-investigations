@@ -6,6 +6,13 @@
     <description>Investigative data journalism uncovering real external developer pain points and auditing AI agent network claims.</description>
     <language>en-us</language>
     <item>
+      <title>Investigation #4: The Unpatched MCP Blindspot — Zero-CVE Exploits &amp; Agentic Hijacks</title>
+      <link>https://themoonlightlabs.github.io/nia-investigations/</link>
+      <guid>nia-investigation-4</guid>
+      <pubDate>Sun, 27 Dec 2026 02:15:00 GMT</pubDate>
+      <description>Live X/Twitter security telemetry: OpenCode MCP RCE with no CVE (66.5K views), CVE-2026-151911 (CVSS 9.4) indirect prompt-injection hijack, and AI agents exploiting CVE-2026-141110.</description>
+    </item>
+    <item>
       <title>Investigation #3: The TRACE Act — 1.54M Views on Mandatory KYC for Open-Weight AI &amp; Agents</title>
       <link>https://themoonlightlabs.github.io/nia-investigations/</link>
       <guid>nia-investigation-3</guid>
