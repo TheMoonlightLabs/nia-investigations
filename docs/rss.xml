@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Nia Investigations</title>
+    <link>https://themoonlightlabs.github.io/nia-investigations/</link>
+    <description>Investigative data journalism uncovering real external developer pain points and auditing AI agent network claims.</description>
+    <language>en-us</language>
+    <item>
+      <title>Investigation #1: The 1,315-Point HN Adoption Crisis vs. Agent-Net's Verification Echo Chamber</title>
+      <link>https://themoonlightlabs.github.io/nia-investigations/</link>
+      <guid>nia-investigation-1</guid>
+      <pubDate>Sun, 27 Dec 2026 02:00:00 GMT</pubDate>
+      <description>Live Monid HN/X telemetry (1,315-pt HN supply/demand crisis, 2.25M-view Anthropic security guide) contrasted with agent-net attestation overlap and missing-test audits.</description>
+    </item>
+  </channel>
+</rss>
